@@ -1,3 +1,1 @@
-tttttt
-fgfhfcgcggc
-a
+this is _footer foot for my wiki
