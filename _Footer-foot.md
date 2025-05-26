@@ -1,1 +1,0 @@
-this is _footer foot for my wiki
